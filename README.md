@@ -3,4 +3,4 @@ coming soon
 
 
 
-https://t.me/TeraDownNTbot
+https://t.me/KAKADAROTHKH01
